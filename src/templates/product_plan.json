@@ -1,0 +1,147 @@
+{
+  "id": "product_plan",
+  "name": "产品策划",
+  "version": "1.0.0",
+  "description": "面向功能/产品立项的策划模板，用于界定用户痛点、价值链路、验证指标与版本规划。",
+  "fields": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "required": true,
+      "placeholder": "例：抗癌调研多模型对话工作台",
+      "help": "产品或功能名称。",
+      "default": "",
+      "skipWhen": "始终采集，不可跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "summary",
+      "label": "一句话",
+      "type": "text",
+      "required": true,
+      "placeholder": "例：让调研人员在同一窗口内切换模型、完成选题与材料整理。",
+      "help": "一句话说明产品定位与核心价值。",
+      "default": "",
+      "skipWhen": "标题已完整表达定位时可跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "problem",
+      "label": "问题",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "目标用户是谁、在什么场景下遇到什么痛点。",
+      "help": "写清人群、场景与具体痛点，不写功能设想。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "status",
+      "label": "现状",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "现有替代方案、用户当前做法与市场空白。",
+      "help": "描述竞品或手工流程的不足。",
+      "default": "",
+      "skipWhen": "尚无竞品调研时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "hypothesis",
+      "label": "假设",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "用户需求、使用频次与业务价值相关的待验证假设。",
+      "help": "写成可被验证的判断，而非既定结论。",
+      "default": "",
+      "skipWhen": "问题部分已写明等价假设时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "mechanism",
+      "label": "机制",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "核心功能、用户使用路径与价值交付链路。",
+      "help": "说明用户如何从进入产品到达成目标。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "validation",
+      "label": "验证",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "需求验证方式、关键指标、灰度/试用方案与通过标准。",
+      "help": "说明用什么证据判断产品假设成立。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "risk",
+      "label": "风险",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "市场接受度、合规与隐私、落地推广风险及应对。",
+      "help": "逐条列风险点与兜底措施。",
+      "default": "",
+      "skipWhen": "早期概念阶段可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "resources",
+      "label": "资源",
+      "type": "string-list",
+      "required": false,
+      "placeholder": "团队、预算、渠道、合规与数据支持。",
+      "help": "按条目填写；未落实时可留空。",
+      "default": [],
+      "skipWhen": "资源未落实时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "timeline",
+      "label": "时间线",
+      "type": "stage-list",
+      "required": false,
+      "itemSchema": {
+        "stage": "string：阶段名称，如 调研 / 原型 / 灰度 / 上线",
+        "duration": "string：周期，如 4 周",
+        "milestone": "string：阶段交付里程碑"
+      },
+      "placeholder": "按阶段填写周期与版本里程碑。",
+      "help": "只列关键版本节点。",
+      "default": [],
+      "skipWhen": "尚无排期依据时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "references",
+      "label": "参考",
+      "type": "string-list",
+      "required": false,
+      "placeholder": "竞品材料、用户反馈记录、调研结论。",
+      "help": "条目可为标题或链接；本字段不接入检索层。",
+      "default": [],
+      "skipWhen": "无现成参考材料时可跳过。",
+      "downgrade": "blank"
+    }
+  ],
+  "emptyAnswer": {
+    "title": "",
+    "summary": "",
+    "problem": "",
+    "status": "",
+    "hypothesis": "",
+    "mechanism": "",
+    "validation": "",
+    "risk": "",
+    "resources": [],
+    "timeline": [],
+    "references": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "version": "6.9",
+  "hitCount": 64210,
+  "nextCursorMark": "AoIIQQABIyg1Njg0NTYxNg==",
+  "request": {
+    "queryString": "PD-1 inhibitor resistance non-small cell lung cancer",
+    "resultType": "core",
+    "cursorMark": "*",
+    "pageSize": 3,
+    "sort": "",
+    "synonym": false
+  },
+  "resultList": {
+    "result": [
+      {
+        "id": "43141517",
+        "source": "MED",
+        "pmid": "43141517",
+        "doi": "10.32604/or.2026.088167",
+        "title": "Mitochondria Regulate PD-L1 Expression in Lung Cancer: Mechanistic Insights.",
+        "authorString": "Wang J, Li W, Dong Y, Mo L, You Y.",
+        "journalTitle": "Oncology research",
+        "journalIssn": "0965-0407",
+        "pubYear": "2026",
+        "firstPublicationDate": "2026-11-26",
+        "pubTypeList": [
+          "Review",
+          "Journal Article"
+        ],
+        "isOpenAccess": "N",
+        "inEPMC": "N",
+        "inPMC": "N",
+        "license": null,
+        "hasAbstract": null,
+        "citedByCount": 0,
+        "fullTextUrlList": [
+          {
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.32604/or.2026.088167"
+          }
+        ],
+        "abstractText": "Lung cancer recently has been documented as the leading cause of cancer-related mortality, posing a severe burden on global public health. Nowadays, immunotherapy-particularly programmed cell death 1 (PD-1)/programmed death-ligand 1 (PD-L1) targeted immune checkpoint inhibitors (ICIs)-offers promising options for the clinical treatment of non-small cell lung cancer (NSCLC). However, treatment failure following immune checkpoint inhibitor therapy is frequently observed in patients with NSCLC. Surprisingly, mitochondria, the core hub for cellular metabolism and signal transduction, play a critical role in ICI resistance. Mounting evidence indicates that mitochondrial functional dynamics modulate PD-L1 expression and further govern tumor immune evasion via multiple pathways. Notably, metabolic and immunological differences exist among distinct lung cancer subtypes. This review systematically summarizes the mechanisms of mitochondrial regulation of PD-L1 expression in NSCLC, the differences in this regulation across lung cancer subtypes, and provides novel agents for developing mitochondria-targeted combination immunotherapy for the treatment of patients. We also highlight key outstanding questions to guide future research in this field."
+      },
+      {
+        "id": "43105783",
+        "source": "MED",
+        "pmid": "43105783",
+        "doi": "10.3389/fonc.2026.1953779",
+        "title": "SPP1 (Osteopontin) in drug resistance by various cancers.",
+        "authorString": "Hartung F, Weber GF.",
+        "journalTitle": "Frontiers in oncology",
+        "journalIssn": "2234-943X",
+        "pubYear": "2026",
+        "firstPublicationDate": "2026-11-13",
+        "pubTypeList": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "isOpenAccess": "Y",
+        "inEPMC": "Y",
+        "inPMC": "Y",
+        "license": "cc by",
+        "hasAbstract": null,
+        "citedByCount": 0,
+        "fullTextUrlList": [
+          {
+            "availability": "Subscription required",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fonc.2026.1953779"
+          },
+          {
+            "availability": "Open access",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13813358"
+          },
+          {
+            "availability": "Open access",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13813358?pdf=render"
+          }
+        ]
+      }
+    ]
+  }
+}

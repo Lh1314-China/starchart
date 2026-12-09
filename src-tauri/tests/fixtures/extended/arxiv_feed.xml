@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Jwvqm857YnHwXIKpDiBRlZqGy2g</id>
+  <title>arXiv Query: search_query=abs:"Q&amp;A"&amp;id_list=&amp;start=0&amp;max_results=2</title>
+  <updated>2026-12-09T01:50:18Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22Q%26A%22&amp;start=0&amp;max_results=2&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>2</opensearch:itemsPerPage>
+  <opensearch:totalResults>91611</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2410.17110v1</id>
+    <title>Identities for the Rogers-Ramanujan Continued Fraction</title>
+    <updated>2024-10-22T15:35:16Z</updated>
+    <link href="https://arxiv.org/abs/2410.17110v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.17110v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove some new modular identities for the Rogers\textendash Ramanujan continued fraction. For example, if $R(q)$ denotes the Rogers\textendash Ramanujan continued fraction, then \begin{align*}&amp;R(q)R(q^4)=\dfrac{R(q^5)+R(q^{20})-R(q^5)R(q^{20})}{1+R(q^{5})+R(q^{20})},\\ &amp;\dfrac{1}{R(q^{2})R(q^{3})}+R(q^{2})R(q^{3})= 1+\dfrac{R(q)}{R(q^{6})}+\dfrac{R(q^{6})}{R(q)}, \end{align*}and\begin{align*}R(q^2)=\dfrac{R(q)R(q^3)}{R(q^6)}\cdot\dfrac{R(q) R^2(q^3) R(q^6)+2 R(q^6) R(q^{12})+ R(q) R(q^3) R^2(q^{12})}{R(q^3) R(q^6)+2 R(q) R^2(q^3) R(q^{12})+ R^2(q^{12})}.\end{align*} In the process, we also find some new relations for the Rogers-Ramanujan functions by using dissections of theta functions and the quintuple product identity.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-22T15:35:16Z</published>
+    <arxiv:comment>To appear in Journal of the Korean Mathematical Society</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <author>
+      <name>Nayandeep Deka Baruah</name>
+    </author>
+    <author>
+      <name>Pranjal Talukdar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/math/0505548v6</id>
+    <title>On q-Euler numbers, q-Salie numbers and q-Carlitz numbers</title>
+    <updated>2006-08-10T15:23:50Z</updated>
+    <link href="https://arxiv.org/abs/math/0505548v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/math/0505548v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Let $(a;q)_n=\prod_{0\le k&lt;n}(1-aq^k)$ for n=0,1,2,.... Define q-Euler numbers $E_n(q)$, q-Salié numbers $S_n(q)$ and q-Carlitz numbers $C_n(q)$ as follows:
+  $$\sum_{n=0}^{\infty}E_n(q)\frac{x^n}{(q,q)_n} =1/\sum_{n=0}^{\infty}\frac{q^{n(2n-1)}x^{2n}}{(q;q)_{2n}},$$
+  $$\sum_{n=0}^{\infty}S_n(q)\frac{x^n}{(q;q)_n} =\sum_{n=0}^{\infty}\frac{q^{n(n-1)}x^{2n}}{(q;q)_{2n}} /\sum_{n=0}^{\infty}\frac{(-1)^nq^{n(2n-1)}x^{2n}}{(q;q)_{2n}},$$
+  $$\sum_{n=0}^{\infty}C_n(q)\frac{x^n}{(q;q)_n} =\sum_{n=0}^{\infty}\frac{q^{n(n-1)}x^{2n+1}}{(q;q)_{2n+1}} /\sum_{n=0}^{\infty}\frac{(-1)^nq^{n(2n+1)}x^{2n+1}}{(q;q)_{2n+1}}.$$
+  We show that
+  $$E_{2n}(q)-E_{2n+2^{s}t}(q)=[2^s]_{q^t} (mod (1+q)[2^s]_{q^t})$$ for any nonnegative integers n,s,t with t odd, where $[k]_q=(1-q^k)/(1-q)$; this is a q-analogue of Stern's congruence $E_{2n+2^s}=E_{2n}+2^s (mod 2^{s+1})$. We also prove that $(-q;q)_n=\prod_{0&lt;k\le n}(1+q^k)$ divides $S_{2n}(q)$ and the numerator of $C_{2n}(q)$; this extends Carlitz's result that $2^n$ divides the Salié number $S_{2n}$ and the numerator of the Carlitz number $C_{2n}$. Our result on q-Salié numbers implies a conjecture of Guo and Zeng.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2005-05-25T18:15:54Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Acta Arith. 124(2006), 41--57</arxiv:journal_ref>
+    <author>
+      <name>Hao Pan</name>
+    </author>
+    <author>
+      <name>Zhi-Wei Sun</name>
+    </author>
+    <arxiv:doi>10.4064/aa124-1-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.4064/aa124-1-4" title="doi"/>
+  </entry>
+</feed>

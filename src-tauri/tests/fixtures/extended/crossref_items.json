@@ -1,0 +1,212 @@
+{
+    "status":  "ok",
+    "message-type":  "work-list",
+    "message-version":  "1.0.0",
+    "message":  {
+                    "total-results":  2,
+                    "items-per-page":  2,
+                    "items":  [
+                                  {
+                                      "license":  [
+                                                      {
+                                                          "start":  {
+                                                                        "date-parts":  [
+                                                                                           [
+                                                                                               2025,
+                                                                                               10,
+                                                                                               29
+                                                                                           ]
+                                                                                       ],
+                                                                        "date-time":  "2025-10-29T00:00:00Z",
+                                                                        "timestamp":  1761696000000
+                                                                    },
+                                                          "content-version":  "tdm",
+                                                          "delay-in-days":  0,
+                                                          "URL":  "https://creativecommons.org/licenses/by-nc-nd/4.0"
+                                                      },
+                                                      {
+                                                          "start":  {
+                                                                        "date-parts":  [
+                                                                                           [
+                                                                                               2025,
+                                                                                               10,
+                                                                                               29
+                                                                                           ]
+                                                                                       ],
+                                                                        "date-time":  "2025-10-29T00:00:00Z",
+                                                                        "timestamp":  1761696000000
+                                                                    },
+                                                          "content-version":  "vor",
+                                                          "delay-in-days":  0,
+                                                          "URL":  "https://creativecommons.org/licenses/by-nc-nd/4.0"
+                                                      }
+                                                  ],
+                                      "DOI":  "10.1186/s12967-025-07244-1",
+                                      "type":  "journal-article",
+                                      "title":  [
+                                                    "Immunometabolic reprogramming in lung cancer: interplay between immune and stem-like cells in immune checkpoint inhibitor resistance"
+                                                ],
+                                      "author":  [
+                                                     {
+                                                         "ORCID":  "https://orcid.org/0000-0002-8397-1691",
+                                                         "authenticated-orcid":  false,
+                                                         "given":  "Ji-Yong",
+                                                         "family":  "Sung",
+                                                         "sequence":  "first",
+                                                         "affiliation":  [
+
+                                                                         ],
+                                                         "role":  [
+                                                                      {
+                                                                          "vocabulary":  "crossref",
+                                                                          "role":  "author"
+                                                                      }
+                                                                  ]
+                                                     },
+                                                     {
+                                                         "given":  "Eui Tae",
+                                                         "family":  "Kim",
+                                                         "sequence":  "additional",
+                                                         "affiliation":  [
+
+                                                                         ],
+                                                         "role":  [
+                                                                      {
+                                                                          "vocabulary":  "crossref",
+                                                                          "role":  "author"
+                                                                      }
+                                                                  ]
+                                                     }
+                                                 ],
+                                      "container-title":  [
+                                                              "Journal of Translational Medicine"
+                                                          ],
+                                      "issued":  {
+                                                     "date-parts":  [
+                                                                        [
+                                                                            2025,
+                                                                            10,
+                                                                            29
+                                                                        ]
+                                                                    ]
+                                                 },
+                                      "URL":  "https://doi.org/10.1186/s12967-025-07244-1",
+                                      "published":  {
+                                                        "date-parts":  [
+                                                                           [
+                                                                               2025,
+                                                                               10,
+                                                                               29
+                                                                           ]
+                                                                       ]
+                                                    }
+                                  },
+                                  {
+                                      "license":  [
+                                                      {
+                                                          "start":  {
+                                                                        "date-parts":  [
+                                                                                           [
+                                                                                               2026,
+                                                                                               1,
+                                                                                               8
+                                                                                           ]
+                                                                                       ],
+                                                                        "date-time":  "2026-01-08T00:00:00Z",
+                                                                        "timestamp":  1767830400000
+                                                                    },
+                                                          "content-version":  "vor",
+                                                          "delay-in-days":  0,
+                                                          "URL":  "https://creativecommons.org/licenses/by/4.0/"
+                                                      }
+                                                  ],
+                                      "abstract":  "\u003cjats:p\u003eImmune checkpoint inhibitors (ICIs) have redefined the therapeutic paradigm of non-small cell lung cancer (NSCLC), offering durable remission in select patients by reactivating anti-tumor T cell responses. Yet, this clinical triumph is tempered by the reality that most patients experience either primary resistance or relapse due to acquired resistance, underscoring an urgent need for mechanistically grounded solutions. Resistance arises through a complex interplay of tumor-intrinsic mechanisms, including defects in antigen presentation, interferon signaling disruption, and oncogenic pathway activation (EGFR, KRAS, MET), and tumor-extrinsic factors such as immunosuppressive cell populations, inhibitory cytokines, and metabolic rewiring of the tumor microenvironment (TME). This review provides a comprehensive synthesis of emerging pharmacological strategies aimed at reversing ICI resistance in NSCLC. Promising avenues include dual or multi-checkpoint inhibition (targeting LAG-3, TIGIT, TIM-3), integration of epigenetic reprogrammers to resensitize immune-silent tumors, and metabolic interventions that normalize the TME. Additionally, combination regimens with oncogene-directed therapies, engineered cytokine analogs, neoantigen-based vaccines, and adoptive T cell therapies are reshaping the frontier of immunoresistant NSCLC management. We also highlight pivotal clinical trials—both completed and ongoing that illuminate translational breakthroughs and therapeutic pitfalls. Looking ahead, the field must grapple with key challenges: the refinement of predictive biomarkers, stratification of patients through genomic, immunologic, and microbiome-based profiling, and the management of toxicity in complex combination protocols. Ultimately, a shift toward highly personalized, biomarker-guided therapeutic strategies holds the greatest promise for overcoming resistance and extending the reach of immunotherapy in NSCLC.\u003c/jats:p\u003e",
+                                      "DOI":  "10.3389/fonc.2025.1665239",
+                                      "type":  "journal-article",
+                                      "title":  [
+                                                    "Pharmacological strategies to overcome immune checkpoint inhibitor resistance in non-small cell lung cancer"
+                                                ],
+                                      "author":  [
+                                                     {
+                                                         "given":  "Yuyu",
+                                                         "family":  "Xu",
+                                                         "sequence":  "first",
+                                                         "affiliation":  [
+
+                                                                         ],
+                                                         "role":  [
+                                                                      {
+                                                                          "vocabulary":  "crossref",
+                                                                          "role":  "author"
+                                                                      }
+                                                                  ]
+                                                     },
+                                                     {
+                                                         "given":  "Huiling",
+                                                         "family":  "Shen",
+                                                         "sequence":  "additional",
+                                                         "affiliation":  [
+
+                                                                         ],
+                                                         "role":  [
+                                                                      {
+                                                                          "vocabulary":  "crossref",
+                                                                          "role":  "author"
+                                                                      }
+                                                                  ]
+                                                     },
+                                                     {
+                                                         "given":  "Dong",
+                                                         "family":  "Shang",
+                                                         "sequence":  "additional",
+                                                         "affiliation":  [
+
+                                                                         ],
+                                                         "role":  [
+                                                                      {
+                                                                          "vocabulary":  "crossref",
+                                                                          "role":  "author"
+                                                                      }
+                                                                  ]
+                                                     },
+                                                     {
+                                                         "given":  "Cailin",
+                                                         "family":  "Zhu",
+                                                         "sequence":  "additional",
+                                                         "affiliation":  [
+
+                                                                         ],
+                                                         "role":  [
+                                                                      {
+                                                                          "vocabulary":  "crossref",
+                                                                          "role":  "author"
+                                                                      }
+                                                                  ]
+                                                     }
+                                                 ],
+                                      "container-title":  [
+                                                              "Frontiers in Oncology"
+                                                          ],
+                                      "issued":  {
+                                                     "date-parts":  [
+                                                                        [
+                                                                            2026,
+                                                                            1,
+                                                                            8
+                                                                        ]
+                                                                    ]
+                                                 },
+                                      "URL":  "https://doi.org/10.3389/fonc.2025.1665239",
+                                      "published":  {
+                                                        "date-parts":  [
+                                                                           [
+                                                                               2026,
+                                                                               1,
+                                                                               8
+                                                                           ]
+                                                                       ]
+                                                    }
+                                  }
+                              ]
+                }
+}

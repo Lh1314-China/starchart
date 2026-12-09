@@ -1,0 +1,147 @@
+{
+  "id": "research_proposal",
+  "name": "科研立项",
+  "version": "1.0.0",
+  "description": "面向抗癌方向调研的科研立项策划模板，用于生成研究课题的立项初稿。",
+  "fields": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "required": true,
+      "placeholder": "例：针对 XX 靶点在 YY 癌种中的联合用药可行性研究",
+      "help": "说清研究对象、方向与目标癌种，保持在 30 字以内。",
+      "default": "",
+      "skipWhen": "始终采集，不可跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "summary",
+      "label": "一句话",
+      "type": "text",
+      "required": true,
+      "placeholder": "例：验证 XX 干预能否在 YY 人群中降低 ZZ 终点事件发生率。",
+      "help": "用一句话概括研究目标与预期产出。",
+      "default": "",
+      "skipWhen": "标题已完整包含研究目标时可跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "problem",
+      "label": "问题",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "拟解决的科学问题或临床未满足需求。",
+      "help": "描述当前无法回答、或现有方案处理不了的具体问题。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "status",
+      "label": "现状",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "国内外研究进展、已有人群证据、现有疗法局限与未满足需求。",
+      "help": "只写与本问题直接相关的现状，避免罗列无关背景。",
+      "default": "",
+      "skipWhen": "用户明确表示尚无现状调研材料时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "hypothesis",
+      "label": "假设",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "例：在 YY 癌种中抑制 XX 通路可增敏 ZZ 治疗。",
+      "help": "给出可被验证的研究假设，避免写成结论。",
+      "default": "",
+      "skipWhen": "现状部分已写出等价假设时可跳过并复用。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "mechanism",
+      "label": "机制",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "拟验证的生物学机制、通路链条或干预作用路径。",
+      "help": "从靶点/通路到表型的因果链条；机制不明确时可留空待补。",
+      "default": "",
+      "skipWhen": "探索性课题、机制尚不清楚时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "validation",
+      "label": "验证",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "研究设计、样本类型、主要/次要终点指标、对照与验证路径。",
+      "help": "说明用什么数据或实验判断假设是否成立。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "risk",
+      "label": "风险",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "技术风险、样本/数据可得性风险、临床与伦理风险及应对预案。",
+      "help": "逐条列出风险点与对应缓解措施。",
+      "default": "",
+      "skipWhen": "用户判断当前阶段无需评估风险时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "resources",
+      "label": "资源",
+      "type": "string-list",
+      "required": false,
+      "placeholder": "样本、队列、数据集、经费、设备、协作机构等。",
+      "help": "按条目填写；无明确资源时可留空。",
+      "default": [],
+      "skipWhen": "立项早期、资源尚未落实时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "timeline",
+      "label": "时间线",
+      "type": "stage-list",
+      "required": false,
+      "itemSchema": {
+        "stage": "string：阶段名称，如 预实验 / 入组 / 数据分析",
+        "duration": "string：周期，如 3 个月",
+        "milestone": "string：阶段交付里程碑"
+      },
+      "placeholder": "按阶段填写周期与里程碑。",
+      "help": "只列关键阶段，不排细粒度日程。",
+      "default": [],
+      "skipWhen": "尚无排期依据时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "references",
+      "label": "参考",
+      "type": "string-list",
+      "required": false,
+      "placeholder": "相关文献、临床指南、前期数据、会议摘要等。",
+      "help": "条目可为标题或链接；本字段不接入检索层，仅由用户提供。",
+      "default": [],
+      "skipWhen": "无现成参考材料时可跳过。",
+      "downgrade": "blank"
+    }
+  ],
+  "emptyAnswer": {
+    "title": "",
+    "summary": "",
+    "problem": "",
+    "status": "",
+    "hypothesis": "",
+    "mechanism": "",
+    "validation": "",
+    "risk": "",
+    "resources": [],
+    "timeline": [],
+    "references": []
+  }
+}

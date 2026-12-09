@@ -1,0 +1,52 @@
+[package]
+name = "starchart"
+version = "0.2.0"
+description = "星图 StarChart 桌面端"
+authors = ["寒"]
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "starchart_lib"
+# 桌面端只需要 rlib；staticlib/cdylib 是 Tauri 移动端模板用的。
+# 在 Windows GNU 工具链下 cdylib 会触发 ld "export ordinal too large"，故去掉。
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+# Windows 上用系统原生 TLS（Schannel）：不引入 aws-lc / ring 等 C 依赖，体积小、用系统证书存储。
+reqwest = { version = "0.13", default-features = false, features = ["json", "stream", "native-tls", "charset"] }
+futures-util = "0.3"
+async-trait = "0.1"
+async-stream = "0.3"
+regex = "1"
+fastrand = "2"
+log = { version = "0.4", features = ["std"] }
+chrono = { version = "0.4", features = ["clock"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
+quick-xml = "0.42"
+biblib = { version = "0.8", default-features = false, features = ["ris", "bib"] }
+encoding_rs = "0.8"
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.101", features = ["Win32_Foundation", "Win32_Security_Credentials"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
+tempfile = "3"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

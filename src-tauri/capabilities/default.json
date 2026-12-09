@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "星图主窗口默认权限（只开放 core，业务能力全部走自定义命令）",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

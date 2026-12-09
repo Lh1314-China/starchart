@@ -1,0 +1,50 @@
+{
+  "uid": "40133478",
+  "title": "Update 2025: Management of Non‑Small-Cell Lung Cancer.",
+  "pubdate": "2025 Mar 25",
+  "epubdate": "2025 Mar 25",
+  "source": "Lung",
+  "fulljournalname": "Lung",
+  "volume": "203",
+  "issue": "1",
+  "pages": "53",
+  "authors": [
+    "Jeon H",
+    "Wang S",
+    "Song J",
+    "Gill H",
+    "Cheng H"
+  ],
+  "articleids": [
+    {
+      "idtype": "pubmed",
+      "value": "40133478"
+    },
+    {
+      "idtype": "pmc",
+      "value": "PMC11937135"
+    },
+    {
+      "idtype": "pmcid",
+      "value": "pmc-id: PMC11937135;"
+    },
+    {
+      "idtype": "doi",
+      "value": "10.1007/s00408-025-00801-x"
+    },
+    {
+      "idtype": "pii",
+      "value": "10.1007/s00408-025-00801-x"
+    }
+  ],
+  "pubtype": [
+    "Journal Article",
+    "Review"
+  ],
+  "attributes": [
+    "Has Abstract"
+  ],
+  "sortpubdate": "2025/03/25 00:00",
+  "elocationid": "doi: 10.1007/s00408-025-00801-x",
+  "recordstatus": "PubMed - indexed for MEDLINE"
+}

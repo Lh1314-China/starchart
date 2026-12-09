@@ -1,0 +1,767 @@
+{
+  "id": "https://openalex.org/W2156353875",
+  "doi": "https://doi.org/10.1056/nejmoa1504627",
+  "title": "Nivolumab versus Docetaxel in Advanced Squamous-Cell Non–Small-Cell Lung Cancer",
+  "publication_year": 2015,
+  "publication_date": "2015-05-31",
+  "type": "article",
+  "language": "en",
+  "ids": {
+    "openalex": "https://openalex.org/W2156353875",
+    "doi": "https://doi.org/10.1056/nejmoa1504627",
+    "mag": "2156353875",
+    "pmid": "https://pubmed.ncbi.nlm.nih.gov/26028407",
+    "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/4681400"
+  },
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "bronze",
+    "oa_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1504627?articleTools=true",
+    "any_repository_has_fulltext": true
+  },
+  "primary_location": {
+    "id": "doi:10.1056/nejmoa1504627",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1056/nejmoa1504627",
+    "pdf_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1504627?articleTools=true",
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "source": {
+      "id": "https://openalex.org/S62468778",
+      "display_name": "New England Journal of Medicine",
+      "issn_l": "0028-4793",
+      "type": "journal",
+      "is_oa": false
+    }
+  },
+  "best_oa_location": {
+    "id": "doi:10.1056/nejmoa1504627",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1056/nejmoa1504627",
+    "pdf_url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1504627?articleTools=true",
+    "license": null,
+    "version": "publishedVersion"
+  },
+  "biblio": {
+    "volume": "373",
+    "issue": "2",
+    "first_page": "123",
+    "last_page": "135"
+  },
+  "cited_by_count": 8821,
+  "is_retracted": false,
+  "abstract_inverted_index": {
+    "BACKGROUND:": [
+      0
+    ],
+    "Patients": [
+      1
+    ],
+    "with": [
+      2,
+      48,
+      116,
+      126,
+      135,
+      138,
+      163,
+      172,
+      179,
+      183,
+      193,
+      198,
+      249,
+      260,
+      276,
+      279
+    ],
+    "advanced": [
+      3
+    ],
+    "squamous-cell": [
+      4,
+      264
+    ],
+    "non-small-cell": [
+      5
+    ],
+    "lung": [
+      6
+    ],
+    "cancer": [
+      7
+    ],
+    "(NSCLC)": [
+      8
+    ],
+    "who": [
+      9
+    ],
+    "have": [
+      10,
+      18
+    ],
+    "disease": [
+      11,
+      205
+    ],
+    "progression": [
+      12
+    ],
+    "during": [
+      13
+    ],
+    "or": [
+      14,
+      77,
+      204,
+      234
+    ],
+    "after": [
+      15
+    ],
+    "first-line": [
+      16
+    ],
+    "chemotherapy": [
+      17
+    ],
+    "limited": [
+      19
+    ],
+    "treatment": [
+      20
+    ],
+    "options.": [
+      21
+    ],
+    "This": [
+      22
+    ],
+    "randomized,": [
+      23
+    ],
+    "open-label,": [
+      24
+    ],
+    "international,": [
+      25
+    ],
+    "phase": [
+      26
+    ],
+    "3": [
+      27,
+      67,
+      92,
+      233
+    ],
+    "study": [
+      28
+    ],
+    "evaluated": [
+      29
+    ],
+    "the": [
+      30,
+      152,
+      217,
+      241,
+      244,
+      254
+    ],
+    "efficacy": [
+      31
+    ],
+    "and": [
+      32,
+      270
+    ],
+    "safety": [
+      33
+    ],
+    "of": [
+      34,
+      66,
+      71,
+      82,
+      88,
+      130,
+      216,
+      226,
+      231,
+      240,
+      251,
+      282
+    ],
+    "nivolumab,": [
+      35,
+      62
+    ],
+    "a": [
+      36,
+      64,
+      80
+    ],
+    "fully": [
+      37
+    ],
+    "human": [
+      38
+    ],
+    "IgG4": [
+      39
+    ],
+    "programmed": [
+      40
+    ],
+    "death": [
+      41,
+      131,
+      203
+    ],
+    "1": [
+      42,
+      150
+    ],
+    "(PD-1)": [
+      43
+    ],
+    "immune-checkpoint-inhibitor": [
+      44
+    ],
+    "antibody,": [
+      45
+    ],
+    "as": [
+      46,
+      247
+    ],
+    "compared": [
+      47,
+      248
+    ],
+    "docetaxel": [
+      49,
+      139,
+      184,
+      199,
+      255
+    ],
+    "in": [
+      50,
+      238,
+      243,
+      253
+    ],
+    "this": [
+      51
+    ],
+    "patient": [
+      52
+    ],
+    "population.": [
+      53
+    ],
+    "METHODS:": [
+      54
+    ],
+    "We": [
+      55
+    ],
+    "randomly": [
+      56
+    ],
+    "assigned": [
+      57
+    ],
+    "272": [
+      58
+    ],
+    "patients": [
+      59,
+      242,
+      259
+    ],
+    "to": [
+      60,
+      114,
+      124,
+      146,
+      161,
+      170,
+      211
+    ],
+    "receive": [
+      61
+    ],
+    "at": [
+      63,
+      79
+    ],
+    "dose": [
+      65,
+      81
+    ],
+    "mg": [
+      68,
+      84
+    ],
+    "per": [
+      69,
+      85
+    ],
+    "kilogram": [
+      70
+    ],
+    "body": [
+      72
+    ],
+    "weight": [
+      73
+    ],
+    "every": [
+      74,
+      91
+    ],
+    "2": [
+      75
+    ],
+    "weeks,": [
+      76
+    ],
+    "docetaxel,": [
+      78,
+      280
+    ],
+    "75": [
+      83
+    ],
+    "square": [
+      86
+    ],
+    "meter": [
+      87
+    ],
+    "body-surface": [
+      89
+    ],
+    "area": [
+      90
+    ],
+    "weeks.": [
+      93
+    ],
+    "The": [
+      94,
+      102,
+      128,
+      174,
+      186,
+      214
+    ],
+    "primary": [
+      95
+    ],
+    "end": [
+      96
+    ],
+    "point": [
+      97
+    ],
+    "was": [
+      98,
+      106,
+      132,
+      156,
+      177,
+      190,
+      221
+    ],
+    "overall": [
+      99,
+      104,
+      153,
+      266
+    ],
+    "survival.": [
+      100
+    ],
+    "RESULTS:": [
+      101
+    ],
+    "median": [
+      103,
+      187
+    ],
+    "survival": [
+      105,
+      154,
+      189,
+      272
+    ],
+    "9.2": [
+      107
+    ],
+    "months": [
+      108,
+      120,
+      192,
+      197
+    ],
+    "(95%": [
+      109,
+      121,
+      158,
+      167
+    ],
+    "confidence": [
+      110
+    ],
+    "interval": [
+      111
+    ],
+    "[CI],": [
+      112
+    ],
+    "7.3": [
+      113
+    ],
+    "13.3)": [
+      115
+    ],
+    "nivolumab": [
+      117,
+      136,
+      164,
+      180,
+      194,
+      245,
+      277
+    ],
+    "versus": [
+      118,
+      165,
+      181,
+      195
+    ],
+    "6.0": [
+      119
+    ],
+    "CI,": [
+      122,
+      144,
+      159,
+      168,
+      209
+    ],
+    "5.1": [
+      123
+    ],
+    "7.3)": [
+      125
+    ],
+    "docetaxel.": [
+      127,
+      173
+    ],
+    "risk": [
+      129
+    ],
+    "41%": [
+      133
+    ],
+    "lower": [
+      134
+    ],
+    "than": [
+      137,
+      278
+    ],
+    "(hazard": [
+      140,
+      200
+    ],
+    "ratio,": [
+      141
+    ],
+    "0.59;": [
+      142
+    ],
+    "95%": [
+      143,
+      208
+    ],
+    "0.44": [
+      145
+    ],
+    "0.79;": [
+      147
+    ],
+    "P<0.001).": [
+      148,
+      213
+    ],
+    "At": [
+      149
+    ],
+    "year,": [
+      151
+    ],
+    "rate": [
+      155,
+      176
+    ],
+    "42%": [
+      157
+    ],
+    "34": [
+      160
+    ],
+    "50)": [
+      162
+    ],
+    "24%": [
+      166
+    ],
+    "17": [
+      169
+    ],
+    "31)": [
+      171
+    ],
+    "response": [
+      175,
+      268
+    ],
+    "20%": [
+      178
+    ],
+    "9%": [
+      182
+    ],
+    "(P=0.008).": [
+      185
+    ],
+    "progression-free": [
+      188,
+      271
+    ],
+    "3.5": [
+      191
+    ],
+    "2.8": [
+      196
+    ],
+    "ratio": [
+      201
+    ],
+    "for": [
+      202
+    ],
+    "progression,": [
+      206
+    ],
+    "0.62;": [
+      207
+    ],
+    "0.47": [
+      210
+    ],
+    "0.81;": [
+      212
+    ],
+    "expression": [
+      215,
+      284
+    ],
+    "PD-1": [
+      218
+    ],
+    "ligand": [
+      219
+    ],
+    "(PD-L1)": [
+      220
+    ],
+    "neither": [
+      222
+    ],
+    "prognostic": [
+      223
+    ],
+    "nor": [
+      224
+    ],
+    "predictive": [
+      225
+    ],
+    "benefit.": [
+      227
+    ],
+    "Treatment-related": [
+      228
+    ],
+    "adverse": [
+      229
+    ],
+    "events": [
+      230
+    ],
+    "grade": [
+      232
+    ],
+    "4": [
+      235
+    ],
+    "were": [
+      236,
+      273
+    ],
+    "reported": [
+      237
+    ],
+    "7%": [
+      239
+    ],
+    "group": [
+      246
+    ],
+    "55%": [
+      250
+    ],
+    "those": [
+      252
+    ],
+    "group.": [
+      256
+    ],
+    "CONCLUSIONS:": [
+      257
+    ],
+    "Among": [
+      258
+    ],
+    "advanced,": [
+      261
+    ],
+    "previously": [
+      262
+    ],
+    "treated": [
+      263
+    ],
+    "NSCLC,": [
+      265
+    ],
+    "survival,": [
+      267
+    ],
+    "rate,": [
+      269
+    ],
+    "significantly": [
+      274
+    ],
+    "better": [
+      275
+    ],
+    "regardless": [
+      281
+    ],
+    "PD-L1": [
+      283
+    ],
+    "level.": [
+      285
+    ],
+    "(Funded": [
+      286
+    ],
+    "by": [
+      287
+    ],
+    "Bristol-Myers": [
+      288
+    ],
+    "Squibb;": [
+      289
+    ],
+    "CheckMate": [
+      290
+    ],
+    "017": [
+      291
+    ],
+    "ClinicalTrials.gov": [
+      292
+    ],
+    "number,": [
+      293
+    ],
+    "NCT01642004.).": [
+      294
+    ]
+  },
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 293
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 401
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 527
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 626
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 713
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 933
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 1090
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 1027
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 1115
+    },
+    {
+      "year": 2017,
+      "cited_by_count": 1053
+    },
+    {
+      "year": 2016,
+      "cited_by_count": 860
+    },
+    {
+      "year": 2015,
+      "cited_by_count": 172
+    },
+    {
+      "year": 2013,
+      "cited_by_count": 1
+    },
+    {
+      "year": 2012,
+      "cited_by_count": 1
+    }
+  ],
+  "updated_date": "2026-12-08T11:01:30.141942",
+  "created_date": "2016-06-24T00:00:00"
+}

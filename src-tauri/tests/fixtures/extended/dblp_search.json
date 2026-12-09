@@ -1,0 +1,87 @@
+{
+  "result": {
+    "status": {
+      "code": 200,
+      "text": "OK"
+    },
+    "hits": {
+      "total": "3",
+      "computed": "3",
+      "sent": "3",
+      "first": "0",
+      "hit": [
+        {
+          "info": {
+            "authors": {
+              "author": [
+                {
+                  "@pid": "173/3323",
+                  "text": "Jiawei Han"
+                },
+                {
+                  "@pid": "82/915",
+                  "text": "Jian Pei"
+                },
+                {
+                  "@pid": "218/7637",
+                  "text": "Yiheng Zhou"
+                }
+              ]
+            },
+            "title": "Deep learning for natural language processing: a survey",
+            "venue": "NeurIPS",
+            "pages": "1-12",
+            "year": "2023",
+            "type": "Conference and Workshop Papers",
+            "access": "open",
+            "key": "conf/nips/HanPZ23",
+            "doi": "10.5555/3618408.3619000",
+            "ee": "https://doi.org/10.5555/3618408.3619000",
+            "url": "https://dblp.org/rec/conf/nips/HanPZ23"
+          }
+        },
+        {
+          "info": {
+            "authors": {
+              "author": {
+                "@pid": "41/7",
+                "text": "Ada Lovelace"
+              }
+            },
+            "title": "Notes on the Analytical Engine",
+            "venue": "Journal of Computational History",
+            "year": "2022",
+            "type": "Journal Articles",
+            "key": "journals/jch/Lovelace22",
+            "ee": [
+              "https://example.org/mirror/jch-2022-001",
+              "https://doi.org/10.1234/jch.2022.001"
+            ],
+            "url": "https://dblp.org/rec/journals/jch/Lovelace22"
+          }
+        },
+        {
+          "info": {
+            "authors": {
+              "author": [
+                {
+                  "@pid": "9/1",
+                  "text": "Grace Hopper"
+                },
+                {
+                  "@pid": "9/2",
+                  "text": "Alan Turing"
+                }
+              ]
+            },
+            "title": "A Paper Without Year or DOI Fields",
+            "venue": "Informal Publications",
+            "type": "Informal and Other Publications",
+            "key": "conf/xyz/NoYear",
+            "url": "https://dblp.org/rec/conf/xyz/NoYear"
+          }
+        }
+      ]
+    }
+  }
+}

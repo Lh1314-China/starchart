@@ -1,0 +1,147 @@
+{
+  "id": "technical_solution",
+  "name": "技术方案",
+  "version": "1.0.0",
+  "description": "面向工程落地的技术方案策划模板，用于界定问题、技术路线、验证方式与排期。",
+  "fields": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "text",
+      "required": true,
+      "placeholder": "例：多模型 Provider 适配层设计方案",
+      "help": "方案名称，体现要解决的工程问题。",
+      "default": "",
+      "skipWhen": "始终采集，不可跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "summary",
+      "label": "一句话",
+      "type": "text",
+      "required": true,
+      "placeholder": "例：用统一接口屏蔽不同厂商模型的请求、鉴权与流式差异。",
+      "help": "一句话说明方案目标与边界。",
+      "default": "",
+      "skipWhen": "标题已完整表达方案目标时可跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "problem",
+      "label": "问题",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "待解决的工程/技术问题，含触发场景与约束。",
+      "help": "描述现有实现卡住的具体环节，而非泛化痛点。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "status",
+      "label": "现状",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "现有技术栈、已完成实现、当前卡点与相关限制条件。",
+      "help": "只写与本方案相关的现状与约束。",
+      "default": "",
+      "skipWhen": "全新模块、无历史实现时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "hypothesis",
+      "label": "假设",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "方案依赖的前提假设、可用条件与不成立时的退路。",
+      "help": "列出需要先成立的条件；现状已写明约束时可复用。",
+      "default": "",
+      "skipWhen": "现状部分已给出明确前提与约束时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "mechanism",
+      "label": "机制",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "技术路线、模块拆分、关键数据流与接口职责。",
+      "help": "说明各部分如何协作完成目标，不写具体代码实现。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "validation",
+      "label": "验证",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "评测指标、原型验证方式、对照方案与通过标准。",
+      "help": "说明如何判断方案可行，含量化指标或可观察结果。",
+      "default": "",
+      "skipWhen": "不允许跳过。",
+      "downgrade": "ask"
+    },
+    {
+      "key": "risk",
+      "label": "风险",
+      "type": "textarea",
+      "required": false,
+      "placeholder": "技术可行性、外部依赖、性能与兼容性风险及缓解措施。",
+      "help": "逐条列风险点与兜底方案。",
+      "default": "",
+      "skipWhen": "方案评估阶段可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "resources",
+      "label": "资源",
+      "type": "string-list",
+      "required": false,
+      "placeholder": "人力、算力、测试环境、外部接口与工具链。",
+      "help": "按条目填写；未落实时可留空。",
+      "default": [],
+      "skipWhen": "排期未定、资源未落实时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "timeline",
+      "label": "时间线",
+      "type": "stage-list",
+      "required": false,
+      "itemSchema": {
+        "stage": "string：阶段名称，如 设计 / 原型 / 联调 / 交付",
+        "duration": "string：周期，如 2 周",
+        "milestone": "string：阶段交付里程碑"
+      },
+      "placeholder": "按阶段填写周期与里程碑。",
+      "help": "只列关键阶段与交付节点。",
+      "default": [],
+      "skipWhen": "尚无排期依据时可跳过。",
+      "downgrade": "blank"
+    },
+    {
+      "key": "references",
+      "label": "参考",
+      "type": "string-list",
+      "required": false,
+      "placeholder": "相关文档、开源项目、协议标准、基准案例。",
+      "help": "条目可为标题或链接；本字段不接入检索层。",
+      "default": [],
+      "skipWhen": "无现成参考材料时可跳过。",
+      "downgrade": "blank"
+    }
+  ],
+  "emptyAnswer": {
+    "title": "",
+    "summary": "",
+    "problem": "",
+    "status": "",
+    "hypothesis": "",
+    "mechanism": "",
+    "validation": "",
+    "risk": "",
+    "resources": [],
+    "timeline": [],
+    "references": []
+  }
+}

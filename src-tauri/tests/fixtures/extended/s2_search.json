@@ -1,0 +1,44 @@
+{
+  "total": 2,
+  "offset": 0,
+  "next": 0,
+  "data": [
+    {
+      "paperId": "c9b0f2e0e5a2f1b9a4c7d3e8f6a1b2c3d4e5f607",
+      "title": "Nivolumab plus Ipilimumab in Advanced Non-Small-Cell Lung Cancer",
+      "year": 2019,
+      "abstract": "BACKGROUND: In this phase 3 trial, we compared first-line nivolumab plus ipilimumab with chemotherapy in patients with advanced non-small-cell lung cancer (NSCLC) and a high tumor mutational burden. METHODS: We randomly assigned patients to receive nivolumab plus ipilimumab, nivolumab monotherapy, or chemotherapy. The primary end point was progression-free survival. RESULTS: Progression-free survival was significantly longer with nivolumab plus ipilimumab than with chemotherapy among patients with a tumor mutational burden of 10 or more mutations per megabase. CONCLUSIONS: First-line treatment with nivolumab plus ipilimumab resulted in a significantly longer progression-free survival than chemotherapy in patients with a high tumor mutational burden.",
+      "externalIds": {
+        "DOI": "10.1056/NEJMoa1910231",
+        "PubMed": "31562799",
+        "CorpusId": 203857711
+      },
+      "url": "https://www.semanticscholar.org/paper/c9b0f2e0e5a2f1b9a4c7d3e8f6a1b2c3d4e5f607",
+      "venue": "The New England Journal of Medicine",
+      "citationCount": 3542,
+      "isRetracted": false,
+      "publicationDate": "2019-11-21",
+      "publicationTypes": ["JournalArticle"],
+      "openAccessPdf": null
+    },
+    {
+      "paperId": "0a1b2c3d4e5f60718293a4b5c6d7e8f901234567",
+      "title": "Reporting and reproducibility of gene-expression signature studies in early breast cancer",
+      "year": null,
+      "abstract": null,
+      "externalIds": {
+        "DOI": "10.1016/j.annonc.2021.03.201"
+      },
+      "url": "https://www.semanticscholar.org/paper/0a1b2c3d4e5f60718293a4b5c6d7e8f901234567",
+      "venue": "Annals of Oncology",
+      "citationCount": 87,
+      "isRetracted": true,
+      "publicationDate": "2021-05-03",
+      "publicationTypes": ["JournalArticle", "Review"],
+      "openAccessPdf": {
+        "url": "https://example.org/open-access/0a1b2c3d.pdf",
+        "status": "GREEN"
+      }
+    }
+  ]
+}

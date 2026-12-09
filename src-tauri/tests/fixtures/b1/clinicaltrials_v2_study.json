@@ -1,0 +1,106 @@
+{
+  "hasResults": false,
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04253964",
+      "briefTitle": "Pilot Study of Performance Status 2 vs. Performance Status 0-1 Non-small Cell Lung Cancer Patients Treated With Chemo/Immunotherapy",
+      "officialTitle": "Phase II Pilot Study of Performance Status 2 vs. Performance Status 0-1 Non-Small Cell Lung Cancer Patients Treated With Chemo/Immunotherapy",
+      "organization": {
+        "fullName": "Wake Forest University Health Sciences",
+        "class": "OTHER"
+      }
+    },
+    "statusModule": {
+      "overallStatus": "RECRUITING",
+      "statusVerifiedDate": "2026-09",
+      "startDateStruct": {
+        "date": "2020-07-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-09-01",
+        "type": "ESTIMATED"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Wake Forest University Health Sciences",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This pilot study is configured as a non-inferiority comparison of Performance Status 2 patients with Performance Status 0-1 patients, with the goal of demonstrating non-inferiority in terms of efficacy (progression-free survival, overall survival) and safety (rates of adverse events, quality of life) when treating Performance Status 2 patients with the same first-line immunotherapy-based regimen as Performance Status 0-1 patients.",
+      "detailedDescription": "Primary Objective: To demonstrate that proportion of Performance Status 2 participants with progression-free survival at 12 weeks is not inferior to the corresponding proportion of Performance Status 0-1 patients.\n\nSecondary Objective(s)\n\n* To demonstrate that incidence of treatment-related adverse events at 12 weeks in the Performance Status 2 group is not higher than that occurring in the Performance Status 0-1 groups.\n* To demonstrate that change in overall quality of life/global health status at 12 weeks is not inferior in the Performance Status 2 group compared to the change in the Performance Status 0-1 group.\n* To demonstrate that proportion of participants with deterioration in lung-cancer specific symptoms at 12 weeks in the Performance Status 2 group is not higher than the corresponding proportion in the Performance Status 0-1 group."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Nonsmall Cell Lung Cancer",
+        "Performance Status"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 105,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "interventionNames": [
+        "DRUG: Pembrolizumab",
+        "DRUG: Atezolizumab",
+        "DRUG: Cemiplimab-Rwlc",
+        "DRUG: Carboplatin",
+        "DRUG: Paclitaxel",
+        "DRUG: Nab paclitaxel",
+        "DRUG: Pemetrexed",
+        "DRUG: Cisplatin",
+        "OTHER: Quality of Life Questionnaire, lung cancer-specific (QLQ-LC13)",
+        "OTHER: QLQ-C30 Global Health/Quality of Life Questionnaire",
+        "OTHER: COPD Assessment Test and modified Medical Research Council Dyspnea Patient Reported Outcomes",
+        "OTHER: PROMIS and FACT-G Questionnaires",
+        "OTHER: Sleep Disorder Assessments (ISI, Berlin Sleep Questionnaire)"
+      ]
+    },
+    "eligibilityModule": {
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": null,
+      "healthyVolunteers": false
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-12-08"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        "Carcinoma, Non-Small-Cell Lung"
+      ]
+    }
+  }
+}
